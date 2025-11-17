@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dark Todo</h1>
+    <!-- Dark mode toggle placeholder -->
+    <button id="dark-mode-toggle" aria-label="Toggle dark mode">🌓</button>
+  </header>
+
+  <section id="todo-app">
+    <form id="new-task-form">
+      <input id="new-task-input" placeholder="What needs to be done?" required />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+
+    <nav id="filter-nav">
+      <button data-filter="all">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Completed</button>
+    </nav>
+
+    <footer>
+      <span id="tasks-left"></span>
+    </footer>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
